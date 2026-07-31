@@ -1,0 +1,7 @@
+[project]
+name = "particleflow"
+version = "0.1.0"
+description = "A python library for visualising atmospheric flows via particle-based trajectories"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ['numpy', 'matplotlib', 'xarray', 'cartopy', 'numba']
